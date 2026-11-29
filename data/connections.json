@@ -83082,5 +83082,71 @@
                 ]
             }
         ]
+    },
+    {
+        "schema_version": 1,
+        "id": 1266,
+        "date": "2026-11-29",
+        "has_images": false,
+        "words": [
+            "BEAR CRAWL",
+            "BURPEE",
+            "CRUNCH",
+            "MOUNTAIN CLIMBER",
+            "CENT",
+            "FARTHING",
+            "PITTANCE",
+            "SOU",
+            "BELCHER",
+            "GRIFFIN",
+            "HILL",
+            "SIMPSON",
+            "DEMEANING",
+            "DISAPPOINT",
+            "MANTICORE",
+            "ZOOLOGIST"
+        ],
+        "groups": [
+            {
+                "label": "BODYWEIGHT EXERCISES",
+                "tier": "Yellow",
+                "members": [
+                    "BEAR CRAWL",
+                    "BURPEE",
+                    "CRUNCH",
+                    "MOUNTAIN CLIMBER"
+                ]
+            },
+            {
+                "label": "WHIT",
+                "tier": "Green",
+                "members": [
+                    "CENT",
+                    "FARTHING",
+                    "PITTANCE",
+                    "SOU"
+                ]
+            },
+            {
+                "label": "CARTOON FAMILY SURNAMES",
+                "tier": "Blue",
+                "members": [
+                    "BELCHER",
+                    "GRIFFIN",
+                    "HILL",
+                    "SIMPSON"
+                ]
+            },
+            {
+                "label": "ENDING IN WORDS FOR THE MAIN IDEA",
+                "tier": "Purple",
+                "members": [
+                    "DEMEANING",
+                    "DISAPPOINT",
+                    "MANTICORE",
+                    "ZOOLOGIST"
+                ]
+            }
+        ]
     }
 ]
