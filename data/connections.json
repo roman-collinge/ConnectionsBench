@@ -83214,5 +83214,137 @@
                 ]
             }
         ]
+    },
+    {
+        "schema_version": 1,
+        "id": 1268,
+        "date": "2026-12-01",
+        "has_images": false,
+        "words": [
+            "DVR",
+            "PC",
+            "TABLET",
+            "TV",
+            "CD",
+            "LP",
+            "SEQUIN",
+            "WASHER",
+            "NME",
+            "NV",
+            "QT",
+            "XL",
+            "BEAN",
+            "CHI",
+            "MO",
+            "TINSEL"
+        ],
+        "groups": [
+            {
+                "label": "HOME ELECTRONICS",
+                "tier": "Yellow",
+                "members": [
+                    "DVR",
+                    "PC",
+                    "TABLET",
+                    "TV"
+                ]
+            },
+            {
+                "label": "ROUND FLAT THINGS WITH A HOLE IN THE MIDDLE",
+                "tier": "Green",
+                "members": [
+                    "CD",
+                    "LP",
+                    "SEQUIN",
+                    "WASHER"
+                ]
+            },
+            {
+                "label": "LETTERS THAT SOUND LIKE A WORD",
+                "tier": "Blue",
+                "members": [
+                    "NME",
+                    "NV",
+                    "QT",
+                    "XL"
+                ]
+            },
+            {
+                "label": "WORDS BEFORE \"TOWN\" IN U.S. GEOGRAPHIC NICKNAMES",
+                "tier": "Purple",
+                "members": [
+                    "BEAN",
+                    "CHI",
+                    "MO",
+                    "TINSEL"
+                ]
+            }
+        ]
+    },
+    {
+        "schema_version": 1,
+        "id": 1269,
+        "date": "2026-12-02",
+        "has_images": false,
+        "words": [
+            "AGAIN",
+            "ANEW",
+            "ONCE MORE",
+            "OVER",
+            "BIRDBATH",
+            "HAMMOCK",
+            "HOSE",
+            "SHED",
+            "BALLOON",
+            "BASKET",
+            "BURNER",
+            "SANDBAGS",
+            "LOTION",
+            "PARCELLS",
+            "PLOTZ",
+            "TRACTOR"
+        ],
+        "groups": [
+            {
+                "label": "FROM THE TOP",
+                "tier": "Yellow",
+                "members": [
+                    "AGAIN",
+                    "ANEW",
+                    "ONCE MORE",
+                    "OVER"
+                ]
+            },
+            {
+                "label": "THINGS SEEN IN A YARD",
+                "tier": "Green",
+                "members": [
+                    "BIRDBATH",
+                    "HAMMOCK",
+                    "HOSE",
+                    "SHED"
+                ]
+            },
+            {
+                "label": "PARTS OF A HOT AIR BALLOON",
+                "tier": "Blue",
+                "members": [
+                    "BALLOON",
+                    "BASKET",
+                    "BURNER",
+                    "SANDBAGS"
+                ]
+            },
+            {
+                "label": "STARTING WITH PIECES OF LAND",
+                "tier": "Purple",
+                "members": [
+                    "LOTION",
+                    "PARCELLS",
+                    "PLOTZ",
+                    "TRACTOR"
+                ]
+            }
+        ]
     }
 ]
