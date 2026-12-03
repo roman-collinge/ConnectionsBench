@@ -83346,5 +83346,71 @@
                 ]
             }
         ]
+    },
+    {
+        "schema_version": 1,
+        "id": 1270,
+        "date": "2026-12-03",
+        "has_images": false,
+        "words": [
+            "BOIL",
+            "DEVIL",
+            "FRY",
+            "SCRAMBLE",
+            "CHOW",
+            "DOODLE",
+            "LAB",
+            "PIT",
+            "EAGLE",
+            "EYE",
+            "PYRAMID",
+            "WASHINGTON",
+            "ANIME",
+            "RAN MADLY",
+            "SAW NOTHING",
+            "TAXES"
+        ],
+        "groups": [
+            {
+                "label": "WAYS TO PREPARE AN EGG",
+                "tier": "Yellow",
+                "members": [
+                    "BOIL",
+                    "DEVIL",
+                    "FRY",
+                    "SCRAMBLE"
+                ]
+            },
+            {
+                "label": "KINDS OF DOGS, INFORMALLY",
+                "tier": "Green",
+                "members": [
+                    "CHOW",
+                    "DOODLE",
+                    "LAB",
+                    "PIT"
+                ]
+            },
+            {
+                "label": "SEEN ON A U.S. DOLLAR BILL",
+                "tier": "Blue",
+                "members": [
+                    "EAGLE",
+                    "EYE",
+                    "PYRAMID",
+                    "WASHINGTON"
+                ]
+            },
+            {
+                "label": "STATE ANAGRAMS",
+                "tier": "Purple",
+                "members": [
+                    "ANIME",
+                    "RAN MADLY",
+                    "SAW NOTHING",
+                    "TAXES"
+                ]
+            }
+        ]
     }
 ]
