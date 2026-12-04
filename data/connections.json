@@ -83412,5 +83412,71 @@
                 ]
             }
         ]
+    },
+    {
+        "schema_version": 1,
+        "id": 1271,
+        "date": "2026-12-04",
+        "has_images": false,
+        "words": [
+            "FOUL",
+            "FUNKY",
+            "RANK",
+            "RIPE",
+            "CAST",
+            "RATING",
+            "RUNTIME",
+            "SYNOPSIS",
+            "CLASS",
+            "FAMILY",
+            "KINGDOM",
+            "ORDER",
+            "CANNES",
+            "JAWN",
+            "LIEU",
+            "THROWN"
+        ],
+        "groups": [
+            {
+                "label": "STINKY",
+                "tier": "Yellow",
+                "members": [
+                    "FOUL",
+                    "FUNKY",
+                    "RANK",
+                    "RIPE"
+                ]
+            },
+            {
+                "label": "MOVIE LISTING INFO",
+                "tier": "Green",
+                "members": [
+                    "CAST",
+                    "RATING",
+                    "RUNTIME",
+                    "SYNOPSIS"
+                ]
+            },
+            {
+                "label": "TAXONOMIC RANKS",
+                "tier": "Blue",
+                "members": [
+                    "CLASS",
+                    "FAMILY",
+                    "KINGDOM",
+                    "ORDER"
+                ]
+            },
+            {
+                "label": "HOMOPHONES OF SLANG FOR TOILET",
+                "tier": "Purple",
+                "members": [
+                    "CANNES",
+                    "JAWN",
+                    "LIEU",
+                    "THROWN"
+                ]
+            }
+        ]
     }
 ]
