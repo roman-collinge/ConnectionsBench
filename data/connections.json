@@ -83478,5 +83478,71 @@
                 ]
             }
         ]
+    },
+    {
+        "schema_version": 1,
+        "id": 1272,
+        "date": "2026-12-05",
+        "has_images": false,
+        "words": [
+            "CUSHION",
+            "INSULATE",
+            "LINE",
+            "PAD",
+            "BUB",
+            "BUSTER",
+            "JACK",
+            "MAC",
+            "AIRLOCK",
+            "COCKPIT",
+            "POD",
+            "THRUSTER",
+            "ALABAMA CITY",
+            "CALDER SCULPTURE",
+            "PHONE",
+            "PORTABLE"
+        ],
+        "groups": [
+            {
+                "label": "ADD PROTECTIVE MATERIAL TO",
+                "tier": "Yellow",
+                "members": [
+                    "CUSHION",
+                    "INSULATE",
+                    "LINE",
+                    "PAD"
+                ]
+            },
+            {
+                "label": "WAYS TO BRUSQUELY ADDRESS A STRANGER",
+                "tier": "Green",
+                "members": [
+                    "BUB",
+                    "BUSTER",
+                    "JACK",
+                    "MAC"
+                ]
+            },
+            {
+                "label": "SPACESHIP FEATURES",
+                "tier": "Blue",
+                "members": [
+                    "AIRLOCK",
+                    "COCKPIT",
+                    "POD",
+                    "THRUSTER"
+                ]
+            },
+            {
+                "label": "WHAT \"MOBILE\" MIGHT REFER TO",
+                "tier": "Purple",
+                "members": [
+                    "ALABAMA CITY",
+                    "CALDER SCULPTURE",
+                    "PHONE",
+                    "PORTABLE"
+                ]
+            }
+        ]
     }
 ]
