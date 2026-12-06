@@ -83544,5 +83544,71 @@
                 ]
             }
         ]
+    },
+    {
+        "schema_version": 1,
+        "id": 1273,
+        "date": "2026-12-06",
+        "has_images": false,
+        "words": [
+            "COMMUNICATION",
+            "DISPATCH",
+            "LETTER",
+            "MISSIVE",
+            "CALLING CARD",
+            "HALLMARK",
+            "SIGNATURE",
+            "STAMP",
+            "GRAPEVINE",
+            "TABLOID",
+            "TEAPOT",
+            "WATER COOLER",
+            "ADDRESS",
+            "FIGHTER",
+            "LEGAL",
+            "SMARTS"
+        ],
+        "groups": [
+            {
+                "label": "WRITTEN MESSAGE",
+                "tier": "Yellow",
+                "members": [
+                    "COMMUNICATION",
+                    "DISPATCH",
+                    "LETTER",
+                    "MISSIVE"
+                ]
+            },
+            {
+                "label": "IDENTIFYING TRAIT",
+                "tier": "Green",
+                "members": [
+                    "CALLING CARD",
+                    "HALLMARK",
+                    "SIGNATURE",
+                    "STAMP"
+                ]
+            },
+            {
+                "label": "PLACES TO GET THE TEA",
+                "tier": "Blue",
+                "members": [
+                    "GRAPEVINE",
+                    "TABLOID",
+                    "TEAPOT",
+                    "WATER COOLER"
+                ]
+            },
+            {
+                "label": "STREET ___",
+                "tier": "Purple",
+                "members": [
+                    "ADDRESS",
+                    "FIGHTER",
+                    "LEGAL",
+                    "SMARTS"
+                ]
+            }
+        ]
     }
 ]
