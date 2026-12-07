@@ -83610,5 +83610,71 @@
                 ]
             }
         ]
+    },
+    {
+        "schema_version": 1,
+        "id": 1274,
+        "date": "2026-12-07",
+        "has_images": false,
+        "words": [
+            "FLIP",
+            "LEAF",
+            "SKIM",
+            "THUMB",
+            "CAP",
+            "GILLS",
+            "SPORES",
+            "STEM",
+            "BUD",
+            "PILOT",
+            "TRAFFIC",
+            "UV",
+            "ANTHER",
+            "IGER",
+            "ION",
+            "UMA"
+        ],
+        "groups": [
+            {
+                "label": "RIFFLE (THROUGH)",
+                "tier": "Yellow",
+                "members": [
+                    "FLIP",
+                    "LEAF",
+                    "SKIM",
+                    "THUMB"
+                ]
+            },
+            {
+                "label": "PARTS OF A MUSHROOM",
+                "tier": "Green",
+                "members": [
+                    "CAP",
+                    "GILLS",
+                    "SPORES",
+                    "STEM"
+                ]
+            },
+            {
+                "label": "___ LIGHT",
+                "tier": "Blue",
+                "members": [
+                    "BUD",
+                    "PILOT",
+                    "TRAFFIC",
+                    "UV"
+                ]
+            },
+            {
+                "label": "BIG CATS MINUS FIRST LETTER",
+                "tier": "Purple",
+                "members": [
+                    "ANTHER",
+                    "IGER",
+                    "ION",
+                    "UMA"
+                ]
+            }
+        ]
     }
 ]
