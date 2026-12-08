@@ -83676,5 +83676,71 @@
                 ]
             }
         ]
+    },
+    {
+        "schema_version": 1,
+        "id": 1275,
+        "date": "2026-12-08",
+        "has_images": false,
+        "words": [
+            "CRANE",
+            "REACH",
+            "STRAIN",
+            "STRETCH",
+            "ATM",
+            "CALCULATOR",
+            "ELEVATOR",
+            "TELEPHONE",
+            "BREW",
+            "GRIND",
+            "MEASURE",
+            "POUR",
+            "CUPID",
+            "FORKLIFT",
+            "PLATEAU",
+            "SPOONERISM"
+        ],
+        "groups": [
+            {
+                "label": "EXTEND WITH EFFORT",
+                "tier": "Yellow",
+                "members": [
+                    "CRANE",
+                    "REACH",
+                    "STRAIN",
+                    "STRETCH"
+                ]
+            },
+            {
+                "label": "THINGS WITH NUMBERED BUTTONS",
+                "tier": "Green",
+                "members": [
+                    "ATM",
+                    "CALCULATOR",
+                    "ELEVATOR",
+                    "TELEPHONE"
+                ]
+            },
+            {
+                "label": "COFFEE-MAKING VERBS",
+                "tier": "Blue",
+                "members": [
+                    "BREW",
+                    "GRIND",
+                    "MEASURE",
+                    "POUR"
+                ]
+            },
+            {
+                "label": "STARTING WITH TABLEWARE",
+                "tier": "Purple",
+                "members": [
+                    "CUPID",
+                    "FORKLIFT",
+                    "PLATEAU",
+                    "SPOONERISM"
+                ]
+            }
+        ]
     }
 ]
