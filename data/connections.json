@@ -83742,5 +83742,71 @@
                 ]
             }
         ]
+    },
+    {
+        "schema_version": 1,
+        "id": 1276,
+        "date": "2026-12-09",
+        "has_images": false,
+        "words": [
+            "GANDER",
+            "GLANCE",
+            "LOOK",
+            "PEEP",
+            "FINS",
+            "MASK",
+            "REGULATOR",
+            "TANK",
+            "BULL",
+            "LION",
+            "RAM",
+            "SCALES",
+            "BILLY",
+            "GOOSE",
+            "PUTTY",
+            "STRING"
+        ],
+        "groups": [
+            {
+                "label": "GLIMPSE",
+                "tier": "Yellow",
+                "members": [
+                    "GANDER",
+                    "GLANCE",
+                    "LOOK",
+                    "PEEP"
+                ]
+            },
+            {
+                "label": "SCUBA GEAR",
+                "tier": "Green",
+                "members": [
+                    "FINS",
+                    "MASK",
+                    "REGULATOR",
+                    "TANK"
+                ]
+            },
+            {
+                "label": "ZODIAC SYMBOLS",
+                "tier": "Blue",
+                "members": [
+                    "BULL",
+                    "LION",
+                    "RAM",
+                    "SCALES"
+                ]
+            },
+            {
+                "label": "SILLY ___",
+                "tier": "Purple",
+                "members": [
+                    "BILLY",
+                    "GOOSE",
+                    "PUTTY",
+                    "STRING"
+                ]
+            }
+        ]
     }
 ]
