@@ -83808,5 +83808,71 @@
                 ]
             }
         ]
+    },
+    {
+        "schema_version": 1,
+        "id": 1277,
+        "date": "2026-12-10",
+        "has_images": false,
+        "words": [
+            "INDEED",
+            "NO DOUBT",
+            "SURE",
+            "TOTALLY",
+            "BRICK",
+            "MEATLOAF",
+            "SHOEBOX",
+            "TOASTER",
+            "GARBAGE",
+            "GERMS",
+            "POISON",
+            "RANCID",
+            "DISAPPEAR",
+            "MINIFIG",
+            "PEPLUM",
+            "SUBLIME"
+        ],
+        "groups": [
+            {
+                "label": "EXPRESSIONS OF AGREEMENT",
+                "tier": "Yellow",
+                "members": [
+                    "INDEED",
+                    "NO DOUBT",
+                    "SURE",
+                    "TOTALLY"
+                ]
+            },
+            {
+                "label": "RECTANGULAR BLOCKS",
+                "tier": "Green",
+                "members": [
+                    "BRICK",
+                    "MEATLOAF",
+                    "SHOEBOX",
+                    "TOASTER"
+                ]
+            },
+            {
+                "label": "BANDS WITH UNHEALTHY-SOUNDING NAMES",
+                "tier": "Blue",
+                "members": [
+                    "GARBAGE",
+                    "GERMS",
+                    "POISON",
+                    "RANCID"
+                ]
+            },
+            {
+                "label": "ENDING IN FRUITS",
+                "tier": "Purple",
+                "members": [
+                    "DISAPPEAR",
+                    "MINIFIG",
+                    "PEPLUM",
+                    "SUBLIME"
+                ]
+            }
+        ]
     }
 ]
