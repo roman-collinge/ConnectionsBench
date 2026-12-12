@@ -83874,5 +83874,137 @@
                 ]
             }
         ]
+    },
+    {
+        "schema_version": 1,
+        "id": 1278,
+        "date": "2026-12-11",
+        "has_images": false,
+        "words": [
+            "COUNT",
+            "DUKE",
+            "EARL",
+            "LORD",
+            "DOTTED",
+            "EIGHTH",
+            "HALF",
+            "WHOLE",
+            "GROSS",
+            "MARKED",
+            "OBVIOUS",
+            "PATENT",
+            "CAUTIOUS",
+            "DELICATE",
+            "GENT",
+            "GINGER"
+        ],
+        "groups": [
+            {
+                "label": "NOBLE TITLES",
+                "tier": "Yellow",
+                "members": [
+                    "COUNT",
+                    "DUKE",
+                    "EARL",
+                    "LORD"
+                ]
+            },
+            {
+                "label": "WORDS USED TO DESCRIBE MUSICAL NOTE LENGTHS",
+                "tier": "Green",
+                "members": [
+                    "DOTTED",
+                    "EIGHTH",
+                    "HALF",
+                    "WHOLE"
+                ]
+            },
+            {
+                "label": "CONSPICUOUS",
+                "tier": "Blue",
+                "members": [
+                    "GROSS",
+                    "MARKED",
+                    "OBVIOUS",
+                    "PATENT"
+                ]
+            },
+            {
+                "label": "SYNONYMS FOR \"CAREFULLY,\" MINUS \"LY\"",
+                "tier": "Purple",
+                "members": [
+                    "CAUTIOUS",
+                    "DELICATE",
+                    "GENT",
+                    "GINGER"
+                ]
+            }
+        ]
+    },
+    {
+        "schema_version": 1,
+        "id": 1279,
+        "date": "2026-12-12",
+        "has_images": false,
+        "words": [
+            "BENEFIT",
+            "GOOD",
+            "INTEREST",
+            "SAKE",
+            "GORILLA",
+            "HEDGEHOG",
+            "PLUMBER",
+            "TOMB RAIDER",
+            "LEFT",
+            "PORT",
+            "SINISTER",
+            "WEST",
+            "DIAGNOSE",
+            "HIGHBROW",
+            "URCHIN",
+            "VERMOUTH"
+        ],
+        "groups": [
+            {
+                "label": "PERSONAL WELL-BEING",
+                "tier": "Yellow",
+                "members": [
+                    "BENEFIT",
+                    "GOOD",
+                    "INTEREST",
+                    "SAKE"
+                ]
+            },
+            {
+                "label": "VIDEO GAME PROTAGONISTS, DESCRIPTIVELY",
+                "tier": "Green",
+                "members": [
+                    "GORILLA",
+                    "HEDGEHOG",
+                    "PLUMBER",
+                    "TOMB RAIDER"
+                ]
+            },
+            {
+                "label": "LEFT, IN DIFFERENT CONTEXTS",
+                "tier": "Blue",
+                "members": [
+                    "LEFT",
+                    "PORT",
+                    "SINISTER",
+                    "WEST"
+                ]
+            },
+            {
+                "label": "ENDING IN PARTS OF THE FACE",
+                "tier": "Purple",
+                "members": [
+                    "DIAGNOSE",
+                    "HIGHBROW",
+                    "URCHIN",
+                    "VERMOUTH"
+                ]
+            }
+        ]
     }
 ]
