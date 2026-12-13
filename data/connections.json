@@ -84006,5 +84006,71 @@
                 ]
             }
         ]
+    },
+    {
+        "schema_version": 1,
+        "id": 1280,
+        "date": "2026-12-13",
+        "has_images": false,
+        "words": [
+            "CHEERIO",
+            "LATER",
+            "PEACE",
+            "TOODLES",
+            "COVER",
+            "DISGUISE",
+            "FRONT",
+            "SCREEN",
+            "BEER",
+            "BUBBLE BATH",
+            "CAPPUCCINO",
+            "WHITECAP",
+            "NIGHT VISION",
+            "SAFETY",
+            "SKI",
+            "SWIMMING"
+        ],
+        "groups": [
+            {
+                "label": "\"BYE!\"",
+                "tier": "Yellow",
+                "members": [
+                    "CHEERIO",
+                    "LATER",
+                    "PEACE",
+                    "TOODLES"
+                ]
+            },
+            {
+                "label": "FACADE",
+                "tier": "Green",
+                "members": [
+                    "COVER",
+                    "DISGUISE",
+                    "FRONT",
+                    "SCREEN"
+                ]
+            },
+            {
+                "label": "THINGS WITH FOAMY TOPS",
+                "tier": "Blue",
+                "members": [
+                    "BEER",
+                    "BUBBLE BATH",
+                    "CAPPUCCINO",
+                    "WHITECAP"
+                ]
+            },
+            {
+                "label": "KINDS OF GOGGLES",
+                "tier": "Purple",
+                "members": [
+                    "NIGHT VISION",
+                    "SAFETY",
+                    "SKI",
+                    "SWIMMING"
+                ]
+            }
+        ]
     }
 ]
