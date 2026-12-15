@@ -84072,5 +84072,137 @@
                 ]
             }
         ]
+    },
+    {
+        "schema_version": 1,
+        "id": 1281,
+        "date": "2026-12-14",
+        "has_images": false,
+        "words": [
+            "MANDOLINE",
+            "PARER",
+            "PESTLE",
+            "SIEVE",
+            "BAH",
+            "HARRUMPH",
+            "POOH",
+            "PSHAW",
+            "MYRRH",
+            "PALO SANTO",
+            "SAGE",
+            "SANDALWOOD",
+            "CANDIDE",
+            "DIRECTORY",
+            "FRANKINCENSE",
+            "PLAINTIFF"
+        ],
+        "groups": [
+            {
+                "label": "KITCHEN GADGETS",
+                "tier": "Yellow",
+                "members": [
+                    "MANDOLINE",
+                    "PARER",
+                    "PESTLE",
+                    "SIEVE"
+                ]
+            },
+            {
+                "label": "OLD-TIMEY EXPRESSIONS OF DISMISSAL",
+                "tier": "Green",
+                "members": [
+                    "BAH",
+                    "HARRUMPH",
+                    "POOH",
+                    "PSHAW"
+                ]
+            },
+            {
+                "label": "THINGS BURNED FOR SCENT",
+                "tier": "Blue",
+                "members": [
+                    "MYRRH",
+                    "PALO SANTO",
+                    "SAGE",
+                    "SANDALWOOD"
+                ]
+            },
+            {
+                "label": "STARTING WITH SYNONYMS FOR FORTHRIGHT",
+                "tier": "Purple",
+                "members": [
+                    "CANDIDE",
+                    "DIRECTORY",
+                    "FRANKINCENSE",
+                    "PLAINTIFF"
+                ]
+            }
+        ]
+    },
+    {
+        "schema_version": 1,
+        "id": 1282,
+        "date": "2026-12-15",
+        "has_images": false,
+        "words": [
+            "BEAT",
+            "METER",
+            "RHYTHM",
+            "TEMPO",
+            "BIRDCAGE",
+            "BRACES",
+            "SLINKY",
+            "WHISK",
+            "AUTO",
+            "RIDE",
+            "WHEELS",
+            "WHIP",
+            "CREAM",
+            "HITTER",
+            "METAL",
+            "WATER"
+        ],
+        "groups": [
+            {
+                "label": "ASPECTS OF MUSICAL TIMING",
+                "tier": "Yellow",
+                "members": [
+                    "BEAT",
+                    "METER",
+                    "RHYTHM",
+                    "TEMPO"
+                ]
+            },
+            {
+                "label": "THINGS MADE WITH WIRE",
+                "tier": "Green",
+                "members": [
+                    "BIRDCAGE",
+                    "BRACES",
+                    "SLINKY",
+                    "WHISK"
+                ]
+            },
+            {
+                "label": "SLANG FOR CAR",
+                "tier": "Blue",
+                "members": [
+                    "AUTO",
+                    "RIDE",
+                    "WHEELS",
+                    "WHIP"
+                ]
+            },
+            {
+                "label": "HEAVY ___",
+                "tier": "Purple",
+                "members": [
+                    "CREAM",
+                    "HITTER",
+                    "METAL",
+                    "WATER"
+                ]
+            }
+        ]
     }
 ]
