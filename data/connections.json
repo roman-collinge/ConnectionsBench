@@ -84204,5 +84204,71 @@
                 ]
             }
         ]
+    },
+    {
+        "schema_version": 1,
+        "id": 1283,
+        "date": "2026-12-16",
+        "has_images": false,
+        "words": [
+            "BAND",
+            "PARTY",
+            "SQUAD",
+            "TEAM",
+            "ESQUIRE",
+            "TIME",
+            "VARIETY",
+            "WIRED",
+            "BROS.",
+            "GALAXY",
+            "KART",
+            "WORLD",
+            "LESSONS",
+            "RESEEDS",
+            "TAPIRS",
+            "WAYNE'S"
+        ],
+        "groups": [
+            {
+                "label": "GROUP",
+                "tier": "Yellow",
+                "members": [
+                    "BAND",
+                    "PARTY",
+                    "SQUAD",
+                    "TEAM"
+                ]
+            },
+            {
+                "label": "MAGAZINES",
+                "tier": "Green",
+                "members": [
+                    "ESQUIRE",
+                    "TIME",
+                    "VARIETY",
+                    "WIRED"
+                ]
+            },
+            {
+                "label": "SUPER MARIO ___ GAMES",
+                "tier": "Blue",
+                "members": [
+                    "BROS.",
+                    "GALAXY",
+                    "KART",
+                    "WORLD"
+                ]
+            },
+            {
+                "label": "HOMOPHONES OF WORDS MEANING \"DIMINISHES\"",
+                "tier": "Purple",
+                "members": [
+                    "LESSONS",
+                    "RESEEDS",
+                    "TAPIRS",
+                    "WAYNE'S"
+                ]
+            }
+        ]
     }
 ]
