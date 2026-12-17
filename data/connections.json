@@ -84270,5 +84270,71 @@
                 ]
             }
         ]
+    },
+    {
+        "schema_version": 1,
+        "id": 1284,
+        "date": "2026-12-17",
+        "has_images": false,
+        "words": [
+            "MISS",
+            "OMIT",
+            "OVERLOOK",
+            "SKIP",
+            "KNITTING NEEDLES",
+            "MAHJONG TILES",
+            "TAP SHOES",
+            "TYPEWRITER",
+            "GREAT MINDS",
+            "JINX",
+            "SAME",
+            "TWINS",
+            "FRYE",
+            "HOPSCOTCH",
+            "REDRUM",
+            "VIRGIN"
+        ],
+        "groups": [
+            {
+                "label": "FAIL TO INCLUDE",
+                "tier": "Yellow",
+                "members": [
+                    "MISS",
+                    "OMIT",
+                    "OVERLOOK",
+                    "SKIP"
+                ]
+            },
+            {
+                "label": "THINGS THAT MAKE A CLACKING SOUND",
+                "tier": "Green",
+                "members": [
+                    "KNITTING NEEDLES",
+                    "MAHJONG TILES",
+                    "TAP SHOES",
+                    "TYPEWRITER"
+                ]
+            },
+            {
+                "label": "THINGS YOU SAY WHEN YOU DO THE SAME THING AS SOMEONE ELSE",
+                "tier": "Blue",
+                "members": [
+                    "GREAT MINDS",
+                    "JINX",
+                    "SAME",
+                    "TWINS"
+                ]
+            },
+            {
+                "label": "ENDING IN LIQUORS",
+                "tier": "Purple",
+                "members": [
+                    "FRYE",
+                    "HOPSCOTCH",
+                    "REDRUM",
+                    "VIRGIN"
+                ]
+            }
+        ]
     }
 ]
