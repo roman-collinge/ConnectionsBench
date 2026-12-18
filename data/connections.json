@@ -84336,5 +84336,71 @@
                 ]
             }
         ]
+    },
+    {
+        "schema_version": 1,
+        "id": 1285,
+        "date": "2026-12-18",
+        "has_images": false,
+        "words": [
+            "ACOUSTIC",
+            "AUDIO",
+            "PHONIC",
+            "SONIC",
+            "BARS",
+            "BEAM",
+            "HORSE",
+            "RINGS",
+            "COLLAR",
+            "CUFFS",
+            "LAPELS",
+            "TAILS",
+            "BAND",
+            "KNUCKLES",
+            "MONKEY",
+            "TACKS"
+        ],
+        "groups": [
+            {
+                "label": "RELATING TO SOUND",
+                "tier": "Yellow",
+                "members": [
+                    "ACOUSTIC",
+                    "AUDIO",
+                    "PHONIC",
+                    "SONIC"
+                ]
+            },
+            {
+                "label": "GYMNASTICS APPARATUS",
+                "tier": "Green",
+                "members": [
+                    "BARS",
+                    "BEAM",
+                    "HORSE",
+                    "RINGS"
+                ]
+            },
+            {
+                "label": "PARTS OF A TAILCOAT",
+                "tier": "Blue",
+                "members": [
+                    "COLLAR",
+                    "CUFFS",
+                    "LAPELS",
+                    "TAILS"
+                ]
+            },
+            {
+                "label": "BRASS ___",
+                "tier": "Purple",
+                "members": [
+                    "BAND",
+                    "KNUCKLES",
+                    "MONKEY",
+                    "TACKS"
+                ]
+            }
+        ]
     }
 ]
