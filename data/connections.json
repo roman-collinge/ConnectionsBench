@@ -84402,5 +84402,71 @@
                 ]
             }
         ]
+    },
+    {
+        "schema_version": 1,
+        "id": 1286,
+        "date": "2026-12-19",
+        "has_images": false,
+        "words": [
+            "COMMON",
+            "GREEN",
+            "QUAD",
+            "SQUARE",
+            "CAPTION",
+            "FILTER",
+            "STICKER",
+            "TAG",
+            "FERRET",
+            "FISH",
+            "FUMBLE",
+            "ROOT",
+            "AQUARIUM",
+            "ARIEL",
+            "CANCEL",
+            "LEG"
+        ],
+        "groups": [
+            {
+                "label": "OPEN PUBLIC SPACES",
+                "tier": "Yellow",
+                "members": [
+                    "COMMON",
+                    "GREEN",
+                    "QUAD",
+                    "SQUARE"
+                ]
+            },
+            {
+                "label": "SOCIAL MEDIA PIC ADD-ONS",
+                "tier": "Green",
+                "members": [
+                    "CAPTION",
+                    "FILTER",
+                    "STICKER",
+                    "TAG"
+                ]
+            },
+            {
+                "label": "RUMMAGE (AROUND)",
+                "tier": "Blue",
+                "members": [
+                    "FERRET",
+                    "FISH",
+                    "FUMBLE",
+                    "ROOT"
+                ]
+            },
+            {
+                "label": "ZODIAC SIGNS WITH LAST LETTER CHANGED",
+                "tier": "Purple",
+                "members": [
+                    "AQUARIUM",
+                    "ARIEL",
+                    "CANCEL",
+                    "LEG"
+                ]
+            }
+        ]
     }
 ]
