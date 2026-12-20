@@ -84468,5 +84468,71 @@
                 ]
             }
         ]
+    },
+    {
+        "schema_version": 1,
+        "id": 1287,
+        "date": "2026-12-20",
+        "has_images": false,
+        "words": [
+            "BLEACHERS",
+            "BULLPEN",
+            "DUGOUT",
+            "MOUND",
+            "CRAYON",
+            "GLOSS",
+            "LINER",
+            "STAIN",
+            "ANGEL",
+            "CLIPPER",
+            "KING",
+            "RAM",
+            "CHIPMUNK",
+            "DENTIST",
+            "DINGHY",
+            "NICKEL"
+        ],
+        "groups": [
+            {
+                "label": "BALLPARK AREAS",
+                "tier": "Yellow",
+                "members": [
+                    "BLEACHERS",
+                    "BULLPEN",
+                    "DUGOUT",
+                    "MOUND"
+                ]
+            },
+            {
+                "label": "LIP MAKEUP FORMATS",
+                "tier": "Green",
+                "members": [
+                    "CRAYON",
+                    "GLOSS",
+                    "LINER",
+                    "STAIN"
+                ]
+            },
+            {
+                "label": "MEMBER OF A LOS ANGELES PRO SPORTS TEAM",
+                "tier": "Blue",
+                "members": [
+                    "ANGEL",
+                    "CLIPPER",
+                    "KING",
+                    "RAM"
+                ]
+            },
+            {
+                "label": "STARTING WITH MINOR IMPERFECTIONS",
+                "tier": "Purple",
+                "members": [
+                    "CHIPMUNK",
+                    "DENTIST",
+                    "DINGHY",
+                    "NICKEL"
+                ]
+            }
+        ]
     }
 ]
