@@ -84534,5 +84534,71 @@
                 ]
             }
         ]
+    },
+    {
+        "schema_version": 1,
+        "id": 1288,
+        "date": "2026-12-21",
+        "has_images": false,
+        "words": [
+            "CHOW",
+            "EATS",
+            "GRUB",
+            "NOSH",
+            "BRIDGE",
+            "NECK",
+            "PEGS",
+            "STRINGS",
+            "PIKE",
+            "SPLIT",
+            "STRADDLE",
+            "TUCK",
+            "FOX",
+            "PIGEON",
+            "RABBIT",
+            "WORM"
+        ],
+        "groups": [
+            {
+                "label": "INFORMAL WORDS FOR FOOD",
+                "tier": "Yellow",
+                "members": [
+                    "CHOW",
+                    "EATS",
+                    "GRUB",
+                    "NOSH"
+                ]
+            },
+            {
+                "label": "PARTS OF A VIOLIN",
+                "tier": "Green",
+                "members": [
+                    "BRIDGE",
+                    "NECK",
+                    "PEGS",
+                    "STRINGS"
+                ]
+            },
+            {
+                "label": "GYMNASTICS JUMPS",
+                "tier": "Blue",
+                "members": [
+                    "PIKE",
+                    "SPLIT",
+                    "STRADDLE",
+                    "TUCK"
+                ]
+            },
+            {
+                "label": "ANIMALS THAT CAN PRECEDE THE WORD \"HOLE\"",
+                "tier": "Purple",
+                "members": [
+                    "FOX",
+                    "PIGEON",
+                    "RABBIT",
+                    "WORM"
+                ]
+            }
+        ]
     }
 ]
