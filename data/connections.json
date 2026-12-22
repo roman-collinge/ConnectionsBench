@@ -84600,5 +84600,71 @@
                 ]
             }
         ]
+    },
+    {
+        "schema_version": 1,
+        "id": 1289,
+        "date": "2026-12-22",
+        "has_images": false,
+        "words": [
+            "ADDRESS",
+            "FIELD",
+            "HANDLE",
+            "TACKLE",
+            "CROSS",
+            "HOOK",
+            "JAB",
+            "UPPERCUT",
+            "BUTTON",
+            "KNOB",
+            "SLIDER",
+            "SWITCH",
+            "HOT",
+            "MOON",
+            "RIM",
+            "SNAP"
+        ],
+        "groups": [
+            {
+                "label": "DEAL WITH",
+                "tier": "Yellow",
+                "members": [
+                    "ADDRESS",
+                    "FIELD",
+                    "HANDLE",
+                    "TACKLE"
+                ]
+            },
+            {
+                "label": "BOXING PUNCHES",
+                "tier": "Green",
+                "members": [
+                    "CROSS",
+                    "HOOK",
+                    "JAB",
+                    "UPPERCUT"
+                ]
+            },
+            {
+                "label": "INTERFACE CONTROLS",
+                "tier": "Blue",
+                "members": [
+                    "BUTTON",
+                    "KNOB",
+                    "SLIDER",
+                    "SWITCH"
+                ]
+            },
+            {
+                "label": "___SHOT",
+                "tier": "Purple",
+                "members": [
+                    "HOT",
+                    "MOON",
+                    "RIM",
+                    "SNAP"
+                ]
+            }
+        ]
     }
 ]
