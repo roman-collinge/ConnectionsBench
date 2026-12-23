@@ -84666,5 +84666,71 @@
                 ]
             }
         ]
+    },
+    {
+        "schema_version": 1,
+        "id": 1290,
+        "date": "2026-12-23",
+        "has_images": false,
+        "words": [
+            "CUT",
+            "NUMBER",
+            "SONG",
+            "TRACK",
+            "DONG",
+            "WON",
+            "YEN",
+            "YUAN",
+            "HAN",
+            "INDIANA",
+            "JACK",
+            "RICK",
+            "CLEMENT",
+            "GRAPE",
+            "ORANG",
+            "TANG"
+        ],
+        "groups": [
+            {
+                "label": "PIECE OF MUSIC",
+                "tier": "Yellow",
+                "members": [
+                    "CUT",
+                    "NUMBER",
+                    "SONG",
+                    "TRACK"
+                ]
+            },
+            {
+                "label": "ASIAN CURRENCIES",
+                "tier": "Green",
+                "members": [
+                    "DONG",
+                    "WON",
+                    "YEN",
+                    "YUAN"
+                ]
+            },
+            {
+                "label": "RECURRING HARRISON FORD CHARACTERS, FAMILIARLY",
+                "tier": "Blue",
+                "members": [
+                    "HAN",
+                    "INDIANA",
+                    "JACK",
+                    "RICK"
+                ]
+            },
+            {
+                "label": "STARTS OF CITRUS FRUITS",
+                "tier": "Purple",
+                "members": [
+                    "CLEMENT",
+                    "GRAPE",
+                    "ORANG",
+                    "TANG"
+                ]
+            }
+        ]
     }
 ]
