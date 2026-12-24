@@ -84732,5 +84732,71 @@
                 ]
             }
         ]
+    },
+    {
+        "schema_version": 1,
+        "id": 1291,
+        "date": "2026-12-24",
+        "has_images": false,
+        "words": [
+            "CHAPTER",
+            "PERIOD",
+            "PHASE",
+            "STAGE",
+            "ANGLE",
+            "AREA",
+            "LENGTH",
+            "VOLUME",
+            "BAKE",
+            "KNEAD",
+            "PROOF",
+            "SCORE",
+            "CLOCKWISE",
+            "INSPIRATIONAL",
+            "MASSAGE",
+            "ULTRASOUND"
+        ],
+        "groups": [
+            {
+                "label": "STRETCH OF TIME",
+                "tier": "Yellow",
+                "members": [
+                    "CHAPTER",
+                    "PERIOD",
+                    "PHASE",
+                    "STAGE"
+                ]
+            },
+            {
+                "label": "THINGS CALCULATED IN GEOMETRY",
+                "tier": "Green",
+                "members": [
+                    "ANGLE",
+                    "AREA",
+                    "LENGTH",
+                    "VOLUME"
+                ]
+            },
+            {
+                "label": "BREADMAKING VERBS",
+                "tier": "Blue",
+                "members": [
+                    "BAKE",
+                    "KNEAD",
+                    "PROOF",
+                    "SCORE"
+                ]
+            },
+            {
+                "label": "ENDING IN SYNONYMS FOR \"PRUDENT\"",
+                "tier": "Purple",
+                "members": [
+                    "CLOCKWISE",
+                    "INSPIRATIONAL",
+                    "MASSAGE",
+                    "ULTRASOUND"
+                ]
+            }
+        ]
     }
 ]
