@@ -84798,5 +84798,71 @@
                 ]
             }
         ]
+    },
+    {
+        "schema_version": 1,
+        "id": 1292,
+        "date": "2026-12-25",
+        "has_images": false,
+        "words": [
+            "DNA",
+            "FINGERPRINT",
+            "ZEBRA STRIPES",
+            "\u2744\ufe0f",
+            "ACHE",
+            "LONG",
+            "YEARN",
+            "\ud83c\udf32",
+            "FUTURE",
+            "PAST",
+            "PERFECT",
+            "\ud83c\udf81",
+            "BATON",
+            "LITTLE",
+            "SAINT",
+            "\ud83c\udf85\ud83c\udffb"
+        ],
+        "groups": [
+            {
+                "label": "FAMOUSLY UNIQUE THINGS",
+                "tier": "Yellow",
+                "members": [
+                    "DNA",
+                    "FINGERPRINT",
+                    "ZEBRA STRIPES",
+                    "\u2744\ufe0f"
+                ]
+            },
+            {
+                "label": "FEEL A STRONG DESIRE (FOR)",
+                "tier": "Green",
+                "members": [
+                    "ACHE",
+                    "LONG",
+                    "YEARN",
+                    "\ud83c\udf32"
+                ]
+            },
+            {
+                "label": "WORDS IN VERB TENSE NAMES",
+                "tier": "Blue",
+                "members": [
+                    "FUTURE",
+                    "PAST",
+                    "PERFECT",
+                    "\ud83c\udf81"
+                ]
+            },
+            {
+                "label": "FIRST WORDS IN U.S. STATE CAPITAL NAMES",
+                "tier": "Purple",
+                "members": [
+                    "BATON",
+                    "LITTLE",
+                    "SAINT",
+                    "\ud83c\udf85\ud83c\udffb"
+                ]
+            }
+        ]
     }
 ]
