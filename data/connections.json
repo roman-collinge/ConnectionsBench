@@ -84864,5 +84864,71 @@
                 ]
             }
         ]
+    },
+    {
+        "schema_version": 1,
+        "id": 1293,
+        "date": "2026-12-26",
+        "has_images": false,
+        "words": [
+            "ANTI",
+            "DIS",
+            "NON",
+            "UN",
+            "BOB",
+            "BOP",
+            "BOUNCE",
+            "NOD",
+            "BLUE",
+            "BOYFRIEND",
+            "MOM",
+            "SKINNY",
+            "CHIP",
+            "FRY",
+            "SKIN",
+            "TOT"
+        ],
+        "groups": [
+            {
+                "label": "NEGATIVE PREFIXES",
+                "tier": "Yellow",
+                "members": [
+                    "ANTI",
+                    "DIS",
+                    "NON",
+                    "UN"
+                ]
+            },
+            {
+                "label": "MOVE UP AND DOWN",
+                "tier": "Green",
+                "members": [
+                    "BOB",
+                    "BOP",
+                    "BOUNCE",
+                    "NOD"
+                ]
+            },
+            {
+                "label": "KINDS OF JEANS",
+                "tier": "Blue",
+                "members": [
+                    "BLUE",
+                    "BOYFRIEND",
+                    "MOM",
+                    "SKINNY"
+                ]
+            },
+            {
+                "label": "UNIT OF A POTATO-BASED SNACK",
+                "tier": "Purple",
+                "members": [
+                    "CHIP",
+                    "FRY",
+                    "SKIN",
+                    "TOT"
+                ]
+            }
+        ]
     }
 ]
