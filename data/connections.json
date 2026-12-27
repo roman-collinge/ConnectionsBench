@@ -84930,5 +84930,71 @@
                 ]
             }
         ]
+    },
+    {
+        "schema_version": 1,
+        "id": 1294,
+        "date": "2026-12-27",
+        "has_images": false,
+        "words": [
+            "FIX",
+            "JAM",
+            "PICKLE",
+            "SCRAPE",
+            "GRATE",
+            "LOG",
+            "POKER",
+            "SCREEN",
+            "LOOP",
+            "MIX",
+            "SAMPLE",
+            "SCRATCH",
+            "AMICABLE",
+            "EUROPE",
+            "HAYWIRE",
+            "RECORD"
+        ],
+        "groups": [
+            {
+                "label": "TOUGH SITUATION",
+                "tier": "Yellow",
+                "members": [
+                    "FIX",
+                    "JAM",
+                    "PICKLE",
+                    "SCRAPE"
+                ]
+            },
+            {
+                "label": "SEEN AROUND A FIREPLACE",
+                "tier": "Green",
+                "members": [
+                    "GRATE",
+                    "LOG",
+                    "POKER",
+                    "SCREEN"
+                ]
+            },
+            {
+                "label": "THINGS A DJ MIGHT DO",
+                "tier": "Blue",
+                "members": [
+                    "LOOP",
+                    "MIX",
+                    "SAMPLE",
+                    "SCRATCH"
+                ]
+            },
+            {
+                "label": "ENDING IN BINDING MATERIALS",
+                "tier": "Purple",
+                "members": [
+                    "AMICABLE",
+                    "EUROPE",
+                    "HAYWIRE",
+                    "RECORD"
+                ]
+            }
+        ]
     }
 ]
