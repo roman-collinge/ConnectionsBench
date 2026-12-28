@@ -84996,5 +84996,71 @@
                 ]
             }
         ]
+    },
+    {
+        "schema_version": 1,
+        "id": 1295,
+        "date": "2026-12-28",
+        "has_images": false,
+        "words": [
+            "BEAD",
+            "DROP",
+            "GLOBULE",
+            "TEAR",
+            "CHANDELIER",
+            "MISTLETOE",
+            "MOBILE",
+            "PI\u00d1ATA",
+            "BRACE",
+            "POST",
+            "STRUT",
+            "STUD",
+            "FABRIC",
+            "FLOSS",
+            "HOOP",
+            "NEEDLE"
+        ],
+        "groups": [
+            {
+                "label": "SMALL BIT OF LIQUID",
+                "tier": "Yellow",
+                "members": [
+                    "BEAD",
+                    "DROP",
+                    "GLOBULE",
+                    "TEAR"
+                ]
+            },
+            {
+                "label": "THINGS SUSPENDED OVERHEAD",
+                "tier": "Green",
+                "members": [
+                    "CHANDELIER",
+                    "MISTLETOE",
+                    "MOBILE",
+                    "PI\u00d1ATA"
+                ]
+            },
+            {
+                "label": "STRUCTURAL SUPPORTS",
+                "tier": "Blue",
+                "members": [
+                    "BRACE",
+                    "POST",
+                    "STRUT",
+                    "STUD"
+                ]
+            },
+            {
+                "label": "EMBROIDERY SUPPLIES",
+                "tier": "Purple",
+                "members": [
+                    "FABRIC",
+                    "FLOSS",
+                    "HOOP",
+                    "NEEDLE"
+                ]
+            }
+        ]
     }
 ]
