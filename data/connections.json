@@ -85062,5 +85062,71 @@
                 ]
             }
         ]
+    },
+    {
+        "schema_version": 1,
+        "id": 1296,
+        "date": "2026-12-29",
+        "has_images": false,
+        "words": [
+            "CHERRY",
+            "GRAPE",
+            "ORANGE",
+            "PLUM",
+            "GENE",
+            "HEIRLOOM",
+            "SURNAME",
+            "TRADITION",
+            "BIRDMAN",
+            "GRAVITY",
+            "PARASITE",
+            "ROMA",
+            "BEEFSTEAK",
+            "CARPET",
+            "MOANA",
+            "OBJECTIVITY"
+        ],
+        "groups": [
+            {
+                "label": "FRUITS",
+                "tier": "Yellow",
+                "members": [
+                    "CHERRY",
+                    "GRAPE",
+                    "ORANGE",
+                    "PLUM"
+                ]
+            },
+            {
+                "label": "THINGS PASSED DOWN THROUGH GENERATIONS",
+                "tier": "Green",
+                "members": [
+                    "GENE",
+                    "HEIRLOOM",
+                    "SURNAME",
+                    "TRADITION"
+                ]
+            },
+            {
+                "label": "BEST DIRECTOR WINNING MOVIES OF THE 2010S",
+                "tier": "Blue",
+                "members": [
+                    "BIRDMAN",
+                    "GRAVITY",
+                    "PARASITE",
+                    "ROMA"
+                ]
+            },
+            {
+                "label": "STARTING WITH COMPLAINING WORDS",
+                "tier": "Purple",
+                "members": [
+                    "BEEFSTEAK",
+                    "CARPET",
+                    "MOANA",
+                    "OBJECTIVITY"
+                ]
+            }
+        ]
     }
 ]
