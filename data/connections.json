@@ -85128,5 +85128,71 @@
                 ]
             }
         ]
+    },
+    {
+        "schema_version": 1,
+        "id": 1297,
+        "date": "2026-12-30",
+        "has_images": false,
+        "words": [
+            "LACKING",
+            "MINUS",
+            "OUT OF",
+            "SANS",
+            "FURIOUS",
+            "LIGHTNING",
+            "METEORIC",
+            "SUPERSONIC",
+            "DOGS",
+            "MAN",
+            "SKYE",
+            "WIGHT",
+            "DOUGH",
+            "PHILLY",
+            "TIGRIS",
+            "YOU"
+        ],
+        "groups": [
+            {
+                "label": "WITHOUT",
+                "tier": "Yellow",
+                "members": [
+                    "LACKING",
+                    "MINUS",
+                    "OUT OF",
+                    "SANS"
+                ]
+            },
+            {
+                "label": "VERY FAST",
+                "tier": "Green",
+                "members": [
+                    "FURIOUS",
+                    "LIGHTNING",
+                    "METEORIC",
+                    "SUPERSONIC"
+                ]
+            },
+            {
+                "label": "ISLE OF ___",
+                "tier": "Blue",
+                "members": [
+                    "DOGS",
+                    "MAN",
+                    "SKYE",
+                    "WIGHT"
+                ]
+            },
+            {
+                "label": "HOMOPHONES OF TERMS FOR FEMALE ANIMALS",
+                "tier": "Purple",
+                "members": [
+                    "DOUGH",
+                    "PHILLY",
+                    "TIGRIS",
+                    "YOU"
+                ]
+            }
+        ]
     }
 ]
