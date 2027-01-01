@@ -85260,5 +85260,71 @@
                 ]
             }
         ]
+    },
+    {
+        "schema_version": 1,
+        "id": 1299,
+        "date": "2027-01-01",
+        "has_images": false,
+        "words": [
+            "BRIGHT",
+            "CLEAN",
+            "CRISP",
+            "FRESH",
+            "COMPASS",
+            "INSET",
+            "LEGEND",
+            "SCALE",
+            "LAP",
+            "RESET",
+            "START",
+            "STOP",
+            "LEAST",
+            "SLATE",
+            "STEAL",
+            "TALES"
+        ],
+        "groups": [
+            {
+                "label": "INVIGORATING ADJECTIVES",
+                "tier": "Yellow",
+                "members": [
+                    "BRIGHT",
+                    "CLEAN",
+                    "CRISP",
+                    "FRESH"
+                ]
+            },
+            {
+                "label": "PARTS OF A MAP",
+                "tier": "Green",
+                "members": [
+                    "COMPASS",
+                    "INSET",
+                    "LEGEND",
+                    "SCALE"
+                ]
+            },
+            {
+                "label": "BUTTONS ON A STOPWATCH",
+                "tier": "Blue",
+                "members": [
+                    "LAP",
+                    "RESET",
+                    "START",
+                    "STOP"
+                ]
+            },
+            {
+                "label": "ANAGRAMS",
+                "tier": "Purple",
+                "members": [
+                    "LEAST",
+                    "SLATE",
+                    "STEAL",
+                    "TALES"
+                ]
+            }
+        ]
     }
 ]
